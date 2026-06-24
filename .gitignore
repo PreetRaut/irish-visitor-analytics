@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+venv/
+env/
+.venv/
+database/*.duckdb
+data/processed/
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
